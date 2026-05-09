@@ -1,0 +1,8 @@
+# Ignore Gemini CLI specific settings
+.gemini/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore log files
+*.log
